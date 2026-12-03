@@ -1,0 +1,7 @@
+
+Django>=5.2,<6.1
+djangorestframework>=3.16
+psycopg[binary]>=3.2
+openai>=2.0
+python-dotenv>=1.0
+django-cors-headers>=4.7
